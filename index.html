@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safe Combination Lock 🔐</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-card">
+        <!-- Header -->
+        <header class="app-header">
+            <span class="badge">kikisaja No. 188</span>
+            <h1>🔐 SAFE COMBINATION LOCK</h1>
+            <p>Putar 3 dial angka untuk menemukan kombinasi rahasia dan buka brankas!</p>
+        </header>
+
+        <!-- Status Visual Brankas -->
+        <div class="vault-status locked" id="vault-status">
+            <span id="vault-icon">🔒</span>
+            <div class="vault-text">
+                <strong id="vault-title">BRANKAS TERKUNCI</strong>
+                <p id="vault-desc">Kunci kombinasi yang benar: [7 - 4 - 1]</p>
+            </div>
+        </div>
+
+        <!-- Panel 3 Dial Angka -->
+        <div class="dials-container">
+            <!-- Dial 1 -->
+            <div class="dial-box">
+                <button type="button" class="btn-dial-spin" onclick="spinDial(0, 1)">▲</button>
+                <div class="dial-screen" id="dial-0">7</div>
+                <button type="button" class="btn-dial-spin" onclick="spinDial(0, -1)">▼</button>
+            </div>
+
+            <!-- Dial 2 -->
+            <div class="dial-box">
+                <button type="button" class="btn-dial-spin" onclick="spinDial(1, 1)">▲</button>
+                <div class="dial-screen" id="dial-1">4</div>
+                <button type="button" class="btn-dial-spin" onclick="spinDial(1, -1)">▼</button>
+            </div>
+
+            <!-- Dial 3 -->
+            <div class="dial-box">
+                <button type="button" class="btn-dial-spin" onclick="spinDial(2, 1)">▲</button>
+                <div class="dial-screen" id="dial-2">1</div>
+                <button type="button" class="btn-dial-spin" onclick="spinDial(2, -1)">▼</button>
+            </div>
+        </div>
+
+        <!-- Tombol Aksi -->
+        <div class="action-row">
+            <button type="button" id="btn-unlock" class="btn-unlock" onclick="checkCombination()">🔑 COBA BUKA</button>
+            <button type="button" id="btn-reset" class="btn-reset" onclick="resetVault()">🔄 ACAK ULANG</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
